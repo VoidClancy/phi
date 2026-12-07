@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:38:17.895Z",
+  "updatedAt": "2026-12-07T12:23:44.283Z",
   "domains": {
     "orm": {
       "name": "ORM Performance",
@@ -17,7 +17,7 @@
             "os": "linux",
             "arch": "amd64",
             "goVersion": "go version go1.26.5 linux/amd64",
-            "cpu": "Intel(R) Xeon(R) 6975P-C",
+            "cpu": "AMD EPYC 9V45 96-Core Processor",
             "cores": 4
           },
           "benchmark": {
@@ -28,174 +28,174 @@
           "operations": {
             "Create": {
               "Bun": {
-                "msPerOp": 0.092222,
-                "opsPerSec": 10843,
-                "bytesPerOp": 5914,
+                "msPerOp": 0.108031,
+                "opsPerSec": 9256,
+                "bytesPerOp": 5918,
                 "allocsPerOp": 31
               },
               "Ent": {
-                "msPerOp": 0.13281,
-                "opsPerSec": 7529,
+                "msPerOp": 0.165016,
+                "opsPerSec": 6060,
                 "bytesPerOp": 3616,
                 "allocsPerOp": 86
               },
               "GORM": {
-                "msPerOp": 0.248306,
-                "opsPerSec": 4027,
-                "bytesPerOp": 7573,
+                "msPerOp": 0.24663,
+                "opsPerSec": 4054,
+                "bytesPerOp": 7574,
                 "allocsPerOp": 87
               },
               "Phi": {
-                "msPerOp": 0.083294,
-                "opsPerSec": 12005,
+                "msPerOp": 0.090387,
+                "opsPerSec": 11063,
                 "bytesPerOp": 2496,
                 "allocsPerOp": 49
               },
               "Raw": {
-                "msPerOp": 0.145781,
-                "opsPerSec": 6859,
+                "msPerOp": 0.154905,
+                "opsPerSec": 6455,
                 "bytesPerOp": 1055,
                 "allocsPerOp": 28
               }
             },
             "CreateMany": {
               "Bun": {
-                "msPerOp": 0.286372,
-                "opsPerSec": 3491,
-                "bytesPerOp": 9771,
+                "msPerOp": 0.262482,
+                "opsPerSec": 3809,
+                "bytesPerOp": 9770,
                 "allocsPerOp": 109
               },
               "Ent": {
-                "msPerOp": 0.328916,
-                "opsPerSec": 3040,
-                "bytesPerOp": 31139,
+                "msPerOp": 0.325233,
+                "opsPerSec": 3074,
+                "bytesPerOp": 31134,
                 "allocsPerOp": 543
               },
               "GORM": {
-                "msPerOp": 0.40773,
-                "opsPerSec": 2452,
-                "bytesPerOp": 29780,
+                "msPerOp": 0.369712,
+                "opsPerSec": 2704,
+                "bytesPerOp": 29779,
                 "allocsPerOp": 238
               },
               "Phi": {
-                "msPerOp": 0.243137,
-                "opsPerSec": 4112,
-                "bytesPerOp": 16779,
+                "msPerOp": 0.219552,
+                "opsPerSec": 4554,
+                "bytesPerOp": 16783,
                 "allocsPerOp": 308
               },
               "Raw": {
-                "msPerOp": 0.302682,
-                "opsPerSec": 3303,
-                "bytesPerOp": 10237,
+                "msPerOp": 0.312299,
+                "opsPerSec": 3202,
+                "bytesPerOp": 10240,
                 "allocsPerOp": 157
               }
             },
             "CreateManyAndReturn": {
               "Bun": {
-                "msPerOp": 0.297419,
-                "opsPerSec": 3362,
-                "bytesPerOp": 11521,
+                "msPerOp": 0.2555,
+                "opsPerSec": 3913,
+                "bytesPerOp": 11520,
                 "allocsPerOp": 191
               },
               "Ent": {
-                "msPerOp": 0.322724,
-                "opsPerSec": 3098,
-                "bytesPerOp": 30850,
+                "msPerOp": 0.326462,
+                "opsPerSec": 3063,
+                "bytesPerOp": 30806,
                 "allocsPerOp": 543
               },
               "GORM": {
-                "msPerOp": 0.399816,
-                "opsPerSec": 2501,
-                "bytesPerOp": 29781,
+                "msPerOp": 0.368785,
+                "opsPerSec": 2711,
+                "bytesPerOp": 29780,
                 "allocsPerOp": 238
               },
               "Phi": {
-                "msPerOp": 0.263948,
-                "opsPerSec": 3788,
-                "bytesPerOp": 22739,
+                "msPerOp": 0.228446,
+                "opsPerSec": 4377,
+                "bytesPerOp": 22791,
                 "allocsPerOp": 419
               },
               "Raw": {
-                "msPerOp": 0.327343,
-                "opsPerSec": 3054,
-                "bytesPerOp": 9910,
+                "msPerOp": 0.318492,
+                "opsPerSec": 3139,
+                "bytesPerOp": 9909,
                 "allocsPerOp": 297
               }
             },
             "CreateManyAndReturnWithDeepSelect": {
               "Bun": {
-                "msPerOp": 0.840978,
-                "opsPerSec": 1189,
-                "bytesPerOp": 97791,
-                "allocsPerOp": 929
+                "msPerOp": 0.723058,
+                "opsPerSec": 1383,
+                "bytesPerOp": 97771,
+                "allocsPerOp": 930
               },
               "Ent": {
-                "msPerOp": 0.888493,
-                "opsPerSec": 1125,
-                "bytesPerOp": 57543,
+                "msPerOp": 0.873575,
+                "opsPerSec": 1144,
+                "bytesPerOp": 57534,
                 "allocsPerOp": 1188
               },
               "GORM": {
-                "msPerOp": 2.679424,
-                "opsPerSec": 373,
-                "bytesPerOp": 70965,
-                "allocsPerOp": 728
+                "msPerOp": 2.363272,
+                "opsPerSec": 423,
+                "bytesPerOp": 70999,
+                "allocsPerOp": 730
               },
               "Phi": {
-                "msPerOp": 2.581254,
-                "opsPerSec": 387,
+                "msPerOp": 2.256036,
+                "opsPerSec": 443,
                 "bytesPerOp": 30033,
                 "allocsPerOp": 573
               },
               "Raw": {
-                "msPerOp": 0.860815,
-                "opsPerSec": 1161,
-                "bytesPerOp": 28602,
+                "msPerOp": 0.802356,
+                "opsPerSec": 1246,
+                "bytesPerOp": 28606,
                 "allocsPerOp": 430
               }
             },
             "CreateWithDeepSelect": {
               "Bun": {
-                "msPerOp": 0.267185,
-                "opsPerSec": 3742,
+                "msPerOp": 0.29862,
+                "opsPerSec": 3348,
                 "bytesPerOp": 18133,
                 "allocsPerOp": 110
               },
               "Ent": {
-                "msPerOp": 0.453577,
-                "opsPerSec": 2204,
+                "msPerOp": 0.504138,
+                "opsPerSec": 1983,
                 "bytesPerOp": 12976,
                 "allocsPerOp": 283
               },
               "GORM": {
-                "msPerOp": 0.38958,
-                "opsPerSec": 2566,
-                "bytesPerOp": 18367,
+                "msPerOp": 0.36919,
+                "opsPerSec": 2708,
+                "bytesPerOp": 18369,
                 "allocsPerOp": 211
               },
               "Phi": {
-                "msPerOp": 0.3267,
-                "opsPerSec": 3060,
+                "msPerOp": 0.340334,
+                "opsPerSec": 2938,
                 "bytesPerOp": 6947,
                 "allocsPerOp": 146
               },
               "Raw": {
-                "msPerOp": 0.301873,
-                "opsPerSec": 3312,
+                "msPerOp": 0.350337,
+                "opsPerSec": 2854,
                 "bytesPerOp": 2989,
                 "allocsPerOp": 72
               }
             },
             "Delete": {
               "Bun": {
-                "msPerOp": 2.728105,
-                "opsPerSec": 366,
-                "bytesPerOp": 6367,
+                "msPerOp": 1.9995,
+                "opsPerSec": 500,
+                "bytesPerOp": 6333,
                 "allocsPerOp": 40
               },
               "Ent": {
-                "msPerOp": 3.827589,
-                "opsPerSec": 261,
+                "msPerOp": 2.032826,
+                "opsPerSec": 491,
                 "bytesPerOp": 2273,
                 "allocsPerOp": 52
               },
@@ -212,137 +212,137 @@
                 "allocsPerOp": 43
               },
               "Raw": {
-                "msPerOp": 3.795523,
-                "opsPerSec": 263,
-                "bytesPerOp": 561,
+                "msPerOp": 1.990115,
+                "opsPerSec": 502,
+                "bytesPerOp": 564,
                 "allocsPerOp": 18
               }
             },
             "FindFirst": {
               "Bun": {
-                "msPerOp": 0.086131,
-                "opsPerSec": 11610,
+                "msPerOp": 0.088075,
+                "opsPerSec": 11353,
                 "bytesPerOp": 6338,
                 "allocsPerOp": 39
               },
               "Ent": {
-                "msPerOp": 0.140553,
-                "opsPerSec": 7114,
+                "msPerOp": 0.159006,
+                "opsPerSec": 6289,
                 "bytesPerOp": 5922,
                 "allocsPerOp": 138
               },
               "GORM": {
-                "msPerOp": 0.088997,
-                "opsPerSec": 11236,
+                "msPerOp": 0.080689,
+                "opsPerSec": 12393,
                 "bytesPerOp": 5954,
                 "allocsPerOp": 88
               },
               "Phi": {
-                "msPerOp": 0.056313,
-                "opsPerSec": 17757,
+                "msPerOp": 0.066158,
+                "opsPerSec": 15115,
                 "bytesPerOp": 1718,
                 "allocsPerOp": 40
               },
               "Raw": {
-                "msPerOp": 0.123799,
-                "opsPerSec": 8077,
-                "bytesPerOp": 1740,
+                "msPerOp": 0.146766,
+                "opsPerSec": 6813,
+                "bytesPerOp": 1739,
                 "allocsPerOp": 41
               }
             },
             "FindMany": {
               "Bun": {
-                "msPerOp": 1.020347,
-                "opsPerSec": 980,
-                "bytesPerOp": 11223,
+                "msPerOp": 0.776496,
+                "opsPerSec": 1287,
+                "bytesPerOp": 11221,
                 "allocsPerOp": 123
               },
               "Ent": {
-                "msPerOp": 0.10073,
-                "opsPerSec": 9927,
+                "msPerOp": 0.102746,
+                "opsPerSec": 9732,
                 "bytesPerOp": 11207,
                 "allocsPerOp": 275
               },
               "GORM": {
-                "msPerOp": 0.12985,
-                "opsPerSec": 7701,
+                "msPerOp": 0.121869,
+                "opsPerSec": 8205,
                 "bytesPerOp": 13796,
                 "allocsPerOp": 220
               },
               "Phi": {
-                "msPerOp": 0.089125,
-                "opsPerSec": 11220,
+                "msPerOp": 0.089582,
+                "opsPerSec": 11162,
                 "bytesPerOp": 5762,
                 "allocsPerOp": 122
               },
               "Raw": {
-                "msPerOp": 1.046379,
-                "opsPerSec": 955,
-                "bytesPerOp": 4247,
+                "msPerOp": 0.829169,
+                "opsPerSec": 1206,
+                "bytesPerOp": 4248,
                 "allocsPerOp": 121
               }
             },
             "FindUnique": {
               "Bun": {
-                "msPerOp": 0.083987,
-                "opsPerSec": 11906,
-                "bytesPerOp": 6338,
+                "msPerOp": 0.088127,
+                "opsPerSec": 11347,
+                "bytesPerOp": 6337,
                 "allocsPerOp": 39
               },
               "Ent": {
-                "msPerOp": 0.127141,
-                "opsPerSec": 7865,
+                "msPerOp": 0.157893,
+                "opsPerSec": 6333,
                 "bytesPerOp": 5922,
                 "allocsPerOp": 138
               },
               "GORM": {
-                "msPerOp": 0.091422,
-                "opsPerSec": 10938,
+                "msPerOp": 0.082415,
+                "opsPerSec": 12133,
                 "bytesPerOp": 5954,
                 "allocsPerOp": 88
               },
               "Phi": {
-                "msPerOp": 0.059577,
-                "opsPerSec": 16785,
+                "msPerOp": 0.065057,
+                "opsPerSec": 15371,
                 "bytesPerOp": 1678,
                 "allocsPerOp": 37
               },
               "Raw": {
-                "msPerOp": 0.130684,
-                "opsPerSec": 7652,
-                "bytesPerOp": 1740,
+                "msPerOp": 0.146023,
+                "opsPerSec": 6848,
+                "bytesPerOp": 1739,
                 "allocsPerOp": 41
               }
             },
             "FindUniqueSelfRef2L": {
               "Bun": {
-                "msPerOp": 0.192655,
-                "opsPerSec": 5190,
+                "msPerOp": 0.185374,
+                "opsPerSec": 5394,
                 "bytesPerOp": 18798,
                 "allocsPerOp": 144
               },
               "Ent": {
-                "msPerOp": 0.440501,
-                "opsPerSec": 2270,
-                "bytesPerOp": 17350,
+                "msPerOp": 0.481933,
+                "opsPerSec": 2074,
+                "bytesPerOp": 17349,
                 "allocsPerOp": 424
               },
               "GORM": {
-                "msPerOp": 0.295258,
-                "opsPerSec": 3386,
-                "bytesPerOp": 28058,
+                "msPerOp": 0.258896,
+                "opsPerSec": 3862,
+                "bytesPerOp": 28057,
                 "allocsPerOp": 331
               },
               "Phi": {
-                "msPerOp": 0.204772,
-                "opsPerSec": 4883,
-                "bytesPerOp": 5542,
+                "msPerOp": 0.198426,
+                "opsPerSec": 5039,
+                "bytesPerOp": 5541,
                 "allocsPerOp": 146
               },
               "Raw": {
-                "msPerOp": 0.232602,
-                "opsPerSec": 4299,
-                "bytesPerOp": 4832,
+                "msPerOp": 0.250377,
+                "opsPerSec": 3993,
+                "bytesPerOp": 4833,
                 "allocsPerOp": 79
               }
             },
@@ -380,65 +380,65 @@
             },
             "Upsert": {
               "Bun": {
-                "msPerOp": 0.103096,
-                "opsPerSec": 9699,
+                "msPerOp": 0.120945,
+                "opsPerSec": 8268,
                 "bytesPerOp": 6111,
                 "allocsPerOp": 33
               },
               "Ent": {
-                "msPerOp": 0.174486,
-                "opsPerSec": 5731,
+                "msPerOp": 0.196024,
+                "opsPerSec": 5101,
                 "bytesPerOp": 6560,
                 "allocsPerOp": 163
               },
               "GORM": {
-                "msPerOp": 0.280208,
-                "opsPerSec": 3568,
-                "bytesPerOp": 9988,
+                "msPerOp": 0.255046,
+                "opsPerSec": 3920,
+                "bytesPerOp": 9986,
                 "allocsPerOp": 104
               },
               "Phi": {
-                "msPerOp": 0.098459,
-                "opsPerSec": 10156,
+                "msPerOp": 0.098922,
+                "opsPerSec": 10108,
                 "bytesPerOp": 3736,
                 "allocsPerOp": 84
               },
               "Raw": {
-                "msPerOp": 0.155898,
-                "opsPerSec": 6414,
-                "bytesPerOp": 1213,
+                "msPerOp": 0.169847,
+                "opsPerSec": 5887,
+                "bytesPerOp": 1212,
                 "allocsPerOp": 31
               }
             },
             "UpsertWithDeepSelect": {
               "Bun": {
-                "msPerOp": 0.384868,
-                "opsPerSec": 2598,
+                "msPerOp": 0.376316,
+                "opsPerSec": 2657,
                 "bytesPerOp": 24408,
-                "allocsPerOp": 164
+                "allocsPerOp": 165
               },
               "Ent": {
-                "msPerOp": 0.533073,
-                "opsPerSec": 1875,
+                "msPerOp": 0.599861,
+                "opsPerSec": 1667,
                 "bytesPerOp": 19037,
                 "allocsPerOp": 468
               },
               "GORM": {
-                "msPerOp": 0.520594,
-                "opsPerSec": 1920,
-                "bytesPerOp": 32195,
+                "msPerOp": 0.500947,
+                "opsPerSec": 1996,
+                "bytesPerOp": 32184,
                 "allocsPerOp": 354
               },
               "Phi": {
-                "msPerOp": 0.329699,
-                "opsPerSec": 3033,
-                "bytesPerOp": 8560,
+                "msPerOp": 0.356879,
+                "opsPerSec": 2802,
+                "bytesPerOp": 8562,
                 "allocsPerOp": 184
               },
               "Raw": {
-                "msPerOp": 0.506508,
-                "opsPerSec": 1974,
-                "bytesPerOp": 5955,
+                "msPerOp": 0.521288,
+                "opsPerSec": 1918,
+                "bytesPerOp": 5953,
                 "allocsPerOp": 104
               }
             }
@@ -456,7 +456,7 @@
             "os": "linux",
             "arch": "amd64",
             "goVersion": "go version go1.26.5 linux/amd64",
-            "cpu": "Intel(R) Xeon(R) 6975P-C",
+            "cpu": "AMD EPYC 7763 64-Core Processor",
             "cores": 4
           },
           "benchmark": {
@@ -467,321 +467,321 @@
           "operations": {
             "Create": {
               "Bun": {
-                "msPerOp": 0.018608,
-                "opsPerSec": 53740,
-                "bytesPerOp": 5858,
-                "allocsPerOp": 39
+                "msPerOp": 0.037463,
+                "opsPerSec": 26693,
+                "bytesPerOp": 5859,
+                "allocsPerOp": 38
               },
               "Ent": {
-                "msPerOp": 0.010366,
-                "opsPerSec": 96469,
-                "bytesPerOp": 3311,
-                "allocsPerOp": 74
+                "msPerOp": 0.016538,
+                "opsPerSec": 60466,
+                "bytesPerOp": 3310,
+                "allocsPerOp": 73
               },
               "GORM": {
-                "msPerOp": 0.019936,
-                "opsPerSec": 50160,
-                "bytesPerOp": 8114,
-                "allocsPerOp": 102
+                "msPerOp": 0.050238,
+                "opsPerSec": 19905,
+                "bytesPerOp": 8109,
+                "allocsPerOp": 101
               },
               "Phi": {
-                "msPerOp": 0.012166,
-                "opsPerSec": 82196,
-                "bytesPerOp": 2865,
+                "msPerOp": 0.017654,
+                "opsPerSec": 56644,
+                "bytesPerOp": 2864,
                 "allocsPerOp": 72
               },
               "Raw": {
-                "msPerOp": 0.009221,
-                "opsPerSec": 108448,
-                "bytesPerOp": 756,
+                "msPerOp": 0.013758,
+                "opsPerSec": 72684,
+                "bytesPerOp": 752,
                 "allocsPerOp": 21
               }
             },
             "CreateMany": {
               "Bun": {
-                "msPerOp": 0.065278,
-                "opsPerSec": 15319,
-                "bytesPerOp": 8202,
+                "msPerOp": 0.105103,
+                "opsPerSec": 9514,
+                "bytesPerOp": 8206,
                 "allocsPerOp": 115
               },
               "Ent": {
-                "msPerOp": 0.067476,
-                "opsPerSec": 14820,
+                "msPerOp": 0.1128,
+                "opsPerSec": 8865,
                 "bytesPerOp": 31378,
-                "allocsPerOp": 478
+                "allocsPerOp": 477
               },
               "GORM": {
-                "msPerOp": 0.068053,
-                "opsPerSec": 14694,
-                "bytesPerOp": 24498,
-                "allocsPerOp": 279
+                "msPerOp": 0.144147,
+                "opsPerSec": 6937,
+                "bytesPerOp": 24428,
+                "allocsPerOp": 278
               },
               "Phi": {
-                "msPerOp": 0.048807,
-                "opsPerSec": 20488,
+                "msPerOp": 0.064323,
+                "opsPerSec": 15546,
                 "bytesPerOp": 15820,
-                "allocsPerOp": 299
+                "allocsPerOp": 298
               },
               "Raw": {
-                "msPerOp": 0.050425,
-                "opsPerSec": 19831,
+                "msPerOp": 0.074694,
+                "opsPerSec": 13387,
                 "bytesPerOp": 7745,
                 "allocsPerOp": 138
               }
             },
             "CreateManyAndReturn": {
               "Bun": {
-                "msPerOp": 0.074407,
-                "opsPerSec": 13439,
-                "bytesPerOp": 9972,
+                "msPerOp": 0.12328,
+                "opsPerSec": 8111,
+                "bytesPerOp": 9973,
                 "allocsPerOp": 205
               },
               "Ent": {
-                "msPerOp": 0.06764,
-                "opsPerSec": 14784,
-                "bytesPerOp": 31378,
-                "allocsPerOp": 478
+                "msPerOp": 0.111737,
+                "opsPerSec": 8949,
+                "bytesPerOp": 31376,
+                "allocsPerOp": 477
               },
               "GORM": {
-                "msPerOp": 0.067777,
-                "opsPerSec": 14754,
-                "bytesPerOp": 24426,
+                "msPerOp": 0.145517,
+                "opsPerSec": 6872,
+                "bytesPerOp": 24431,
                 "allocsPerOp": 279
               },
               "Phi": {
-                "msPerOp": 0.069101,
-                "opsPerSec": 14471,
+                "msPerOp": 0.09673,
+                "opsPerSec": 10338,
                 "bytesPerOp": 22269,
-                "allocsPerOp": 436
+                "allocsPerOp": 435
               },
               "Raw": {
-                "msPerOp": 0.066772,
-                "opsPerSec": 14976,
-                "bytesPerOp": 10489,
+                "msPerOp": 0.10465,
+                "opsPerSec": 9555,
+                "bytesPerOp": 10488,
                 "allocsPerOp": 288
               }
             },
             "CreateManyAndReturnWithDeepSelect": {
               "Bun": {
-                "msPerOp": 0.1926,
-                "opsPerSec": 5192,
-                "bytesPerOp": 92901,
-                "allocsPerOp": 982
+                "msPerOp": 0.305088,
+                "opsPerSec": 3277,
+                "bytesPerOp": 92891,
+                "allocsPerOp": 981
               },
               "Ent": {
-                "msPerOp": 0.140003,
-                "opsPerSec": 7142,
-                "bytesPerOp": 58462,
+                "msPerOp": 0.241955,
+                "opsPerSec": 4132,
+                "bytesPerOp": 58452,
                 "allocsPerOp": 1122
               },
               "GORM": {
-                "msPerOp": 0.164285,
-                "opsPerSec": 6086,
-                "bytesPerOp": 62817,
-                "allocsPerOp": 814
+                "msPerOp": 0.319909,
+                "opsPerSec": 3125,
+                "bytesPerOp": 62767,
+                "allocsPerOp": 813
               },
               "Phi": {
-                "msPerOp": 0.097183,
-                "opsPerSec": 10289,
-                "bytesPerOp": 29672,
+                "msPerOp": 0.184539,
+                "opsPerSec": 5418,
+                "bytesPerOp": 29642,
                 "allocsPerOp": 592
               },
               "Raw": {
-                "msPerOp": 0.112813,
-                "opsPerSec": 8864,
-                "bytesPerOp": 24653,
+                "msPerOp": 0.184634,
+                "opsPerSec": 5416,
+                "bytesPerOp": 24649,
                 "allocsPerOp": 465
               }
             },
             "CreateWithDeepSelect": {
               "Bun": {
-                "msPerOp": 0.0394,
-                "opsPerSec": 25380,
-                "bytesPerOp": 16509,
+                "msPerOp": 0.082987,
+                "opsPerSec": 12050,
+                "bytesPerOp": 16511,
                 "allocsPerOp": 143
               },
               "Ent": {
-                "msPerOp": 0.034527,
-                "opsPerSec": 28962,
-                "bytesPerOp": 12227,
+                "msPerOp": 0.072258,
+                "opsPerSec": 13839,
+                "bytesPerOp": 12226,
                 "allocsPerOp": 274
               },
               "GORM": {
-                "msPerOp": 0.041269,
-                "opsPerSec": 24231,
-                "bytesPerOp": 18536,
+                "msPerOp": 0.113646,
+                "opsPerSec": 8799,
+                "bytesPerOp": 18526,
                 "allocsPerOp": 234
               },
               "Phi": {
-                "msPerOp": 0.024126,
-                "opsPerSec": 41449,
-                "bytesPerOp": 7065,
+                "msPerOp": 0.062502,
+                "opsPerSec": 15999,
+                "bytesPerOp": 7087,
                 "allocsPerOp": 159
               },
               "Raw": {
-                "msPerOp": 0.018115,
-                "opsPerSec": 55202,
-                "bytesPerOp": 2367,
+                "msPerOp": 0.031323,
+                "opsPerSec": 31925,
+                "bytesPerOp": 2366,
                 "allocsPerOp": 73
               }
             },
             "Delete": {
               "Bun": {
-                "msPerOp": 1.171034,
-                "opsPerSec": 853,
-                "bytesPerOp": 6215,
+                "msPerOp": 1.945679,
+                "opsPerSec": 513,
+                "bytesPerOp": 6247,
                 "allocsPerOp": 54
               },
               "Ent": {
-                "msPerOp": 2.417636,
-                "opsPerSec": 413,
-                "bytesPerOp": 1988,
+                "msPerOp": 4.076305,
+                "opsPerSec": 245,
+                "bytesPerOp": 1986,
                 "allocsPerOp": 44
               },
               "GORM": {
-                "msPerOp": 1.232453,
-                "opsPerSec": 811,
-                "bytesPerOp": 8143,
+                "msPerOp": 1.990068,
+                "opsPerSec": 502,
+                "bytesPerOp": 8160,
                 "allocsPerOp": 125
               },
               "Phi": {
-                "msPerOp": 1.143864,
-                "opsPerSec": 874,
-                "bytesPerOp": 2433,
+                "msPerOp": 1.927732,
+                "opsPerSec": 518,
+                "bytesPerOp": 2435,
                 "allocsPerOp": 64
               },
               "Raw": {
-                "msPerOp": 1.142554,
-                "opsPerSec": 875,
-                "bytesPerOp": 278,
+                "msPerOp": 1.914352,
+                "opsPerSec": 522,
+                "bytesPerOp": 277,
                 "allocsPerOp": 11
               }
             },
             "FindFirst": {
               "Bun": {
-                "msPerOp": 0.010488,
-                "opsPerSec": 95347,
-                "bytesPerOp": 6254,
+                "msPerOp": 0.016909,
+                "opsPerSec": 59140,
+                "bytesPerOp": 6253,
                 "allocsPerOp": 53
               },
               "Ent": {
-                "msPerOp": 0.013937,
-                "opsPerSec": 71751,
+                "msPerOp": 0.022691,
+                "opsPerSec": 44070,
                 "bytesPerOp": 5602,
                 "allocsPerOp": 145
               },
               "GORM": {
-                "msPerOp": 0.012649,
-                "opsPerSec": 79057,
+                "msPerOp": 0.023744,
+                "opsPerSec": 42115,
                 "bytesPerOp": 5577,
                 "allocsPerOp": 96
               },
               "Phi": {
-                "msPerOp": 0.005341,
-                "opsPerSec": 187230,
+                "msPerOp": 0.008115,
+                "opsPerSec": 123228,
                 "bytesPerOp": 2020,
                 "allocsPerOp": 61
               },
               "Raw": {
-                "msPerOp": 0.007454,
-                "opsPerSec": 134156,
+                "msPerOp": 0.011747,
+                "opsPerSec": 85128,
                 "bytesPerOp": 1412,
                 "allocsPerOp": 49
               }
             },
             "FindMany": {
               "Bun": {
-                "msPerOp": 0.033389,
-                "opsPerSec": 29949,
+                "msPerOp": 0.05259,
+                "opsPerSec": 19015,
                 "bytesPerOp": 11054,
                 "allocsPerOp": 137
               },
               "Ent": {
-                "msPerOp": 0.030147,
-                "opsPerSec": 33170,
+                "msPerOp": 0.04585,
+                "opsPerSec": 21810,
                 "bytesPerOp": 11133,
                 "allocsPerOp": 289
               },
               "GORM": {
-                "msPerOp": 0.043,
-                "opsPerSec": 23255,
+                "msPerOp": 0.068405,
+                "opsPerSec": 14618,
                 "bytesPerOp": 13230,
                 "allocsPerOp": 223
               },
               "Phi": {
-                "msPerOp": 0.021124,
-                "opsPerSec": 47339,
-                "bytesPerOp": 5895,
+                "msPerOp": 0.030295,
+                "opsPerSec": 33008,
+                "bytesPerOp": 5902,
                 "allocsPerOp": 142
               },
               "Raw": {
-                "msPerOp": 0.026891,
-                "opsPerSec": 37187,
+                "msPerOp": 0.041767,
+                "opsPerSec": 23942,
                 "bytesPerOp": 3847,
                 "allocsPerOp": 128
               }
             },
             "FindUnique": {
               "Bun": {
-                "msPerOp": 0.010343,
-                "opsPerSec": 96683,
-                "bytesPerOp": 6254,
+                "msPerOp": 0.016593,
+                "opsPerSec": 60266,
+                "bytesPerOp": 6253,
                 "allocsPerOp": 53
               },
               "Ent": {
-                "msPerOp": 0.013892,
-                "opsPerSec": 71983,
+                "msPerOp": 0.022811,
+                "opsPerSec": 43838,
                 "bytesPerOp": 5602,
                 "allocsPerOp": 145
               },
               "GORM": {
-                "msPerOp": 0.012682,
-                "opsPerSec": 78851,
+                "msPerOp": 0.02387,
+                "opsPerSec": 41893,
                 "bytesPerOp": 5577,
                 "allocsPerOp": 96
               },
               "Phi": {
-                "msPerOp": 0.005115,
-                "opsPerSec": 195503,
+                "msPerOp": 0.007828,
+                "opsPerSec": 127746,
                 "bytesPerOp": 1980,
                 "allocsPerOp": 58
               },
               "Raw": {
-                "msPerOp": 0.007357,
-                "opsPerSec": 135924,
+                "msPerOp": 0.011463,
+                "opsPerSec": 87237,
                 "bytesPerOp": 1412,
                 "allocsPerOp": 49
               }
             },
             "FindUniqueSelfRef2L": {
               "Bun": {
-                "msPerOp": 0.031752,
-                "opsPerSec": 31494,
-                "bytesPerOp": 16126,
+                "msPerOp": 0.051841,
+                "opsPerSec": 19289,
+                "bytesPerOp": 16127,
                 "allocsPerOp": 188
               },
               "Ent": {
-                "msPerOp": 0.042362,
-                "opsPerSec": 23606,
+                "msPerOp": 0.070671,
+                "opsPerSec": 14150,
                 "bytesPerOp": 16390,
                 "allocsPerOp": 445
               },
               "GORM": {
-                "msPerOp": 0.047398,
-                "opsPerSec": 21097,
+                "msPerOp": 0.091921,
+                "opsPerSec": 10878,
                 "bytesPerOp": 27087,
                 "allocsPerOp": 359
               },
               "Phi": {
-                "msPerOp": 0.01395,
-                "opsPerSec": 71684,
+                "msPerOp": 0.021954,
+                "opsPerSec": 45549,
                 "bytesPerOp": 5514,
                 "allocsPerOp": 172
               },
               "Raw": {
-                "msPerOp": 0.021765,
-                "opsPerSec": 45945,
-                "bytesPerOp": 3744,
+                "msPerOp": 0.033108,
+                "opsPerSec": 30204,
+                "bytesPerOp": 3745,
                 "allocsPerOp": 118
               }
             },
@@ -819,65 +819,65 @@
             },
             "Upsert": {
               "Bun": {
-                "msPerOp": 0.019249,
-                "opsPerSec": 51950,
+                "msPerOp": 0.042555,
+                "opsPerSec": 23499,
                 "bytesPerOp": 6049,
                 "allocsPerOp": 38
               },
               "Ent": {
-                "msPerOp": 0.050008,
-                "opsPerSec": 19996,
+                "msPerOp": 0.103879,
+                "opsPerSec": 9626,
                 "bytesPerOp": 6473,
                 "allocsPerOp": 153
               },
               "GORM": {
-                "msPerOp": 0.023005,
-                "opsPerSec": 43468,
-                "bytesPerOp": 10535,
+                "msPerOp": 0.063301,
+                "opsPerSec": 15797,
+                "bytesPerOp": 10530,
                 "allocsPerOp": 119
               },
               "Phi": {
-                "msPerOp": 0.012385,
-                "opsPerSec": 80742,
+                "msPerOp": 0.018993,
+                "opsPerSec": 52650,
                 "bytesPerOp": 4129,
                 "allocsPerOp": 106
               },
               "Raw": {
-                "msPerOp": 0.009755,
-                "opsPerSec": 102511,
-                "bytesPerOp": 913,
+                "msPerOp": 0.015998,
+                "opsPerSec": 62507,
+                "bytesPerOp": 910,
                 "allocsPerOp": 23
               }
             },
             "UpsertWithDeepSelect": {
               "Bun": {
-                "msPerOp": 0.055938,
-                "opsPerSec": 17876,
+                "msPerOp": 0.117347,
+                "opsPerSec": 8521,
                 "bytesPerOp": 21705,
                 "allocsPerOp": 212
               },
               "Ent": {
-                "msPerOp": 0.128049,
-                "opsPerSec": 7809,
-                "bytesPerOp": 18363,
-                "allocsPerOp": 472
+                "msPerOp": 0.258589,
+                "opsPerSec": 3867,
+                "bytesPerOp": 18361,
+                "allocsPerOp": 471
               },
               "GORM": {
-                "msPerOp": 0.078073,
-                "opsPerSec": 12808,
-                "bytesPerOp": 32099,
+                "msPerOp": 0.185077,
+                "opsPerSec": 5403,
+                "bytesPerOp": 32071,
                 "allocsPerOp": 388
               },
               "Phi": {
-                "msPerOp": 0.027383,
-                "opsPerSec": 36519,
-                "bytesPerOp": 8690,
+                "msPerOp": 0.071588,
+                "opsPerSec": 13968,
+                "bytesPerOp": 8712,
                 "allocsPerOp": 196
               },
               "Raw": {
-                "msPerOp": 0.037957,
-                "opsPerSec": 26345,
-                "bytesPerOp": 4575,
+                "msPerOp": 0.072194,
+                "opsPerSec": 13851,
+                "bytesPerOp": 4574,
                 "allocsPerOp": 136
               }
             }
